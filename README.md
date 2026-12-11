@@ -6,7 +6,7 @@ Dataverse People is a community directory that uses the [People/Dataverse Commun
 - https://github.com/IQSS/dataverse-installations (the [JSON](https://iqss.github.io/dataverse-installations/data/data.json) file, specifically)
 - https://github.com/IQSS/dataverse-tv (the spreadsheet mentioned in the README)
 
-This is very much a work in progress. Please feel free to join the [discussion](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/people.2Edataverse.2Eorg/with/583596564) on Zulip!
+This is very much a work in progress. Please feel free to join the [discussion](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/people.2Edataverse.2Eorg/with/583596564) on Zulip and provide feedback!
 
 ## What it does
 
