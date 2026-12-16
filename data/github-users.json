@@ -1,22 +1,4 @@
 {
-  "srmanda-cs": {
-    "ok": true,
-    "fetchedAt": "2026-04-04T02:01:41.047Z",
-    "profile": {
-      "login": "srmanda-cs",
-      "name": "Ash Manda",
-      "company": "University of North Carolina at Chapel Hill",
-      "location": "Chapel Hill, NC",
-      "bio": "I do computers kinda stuff for cash.",
-      "blog": "",
-      "twitterUsername": "",
-      "followers": 31,
-      "following": 31,
-      "publicRepos": 10,
-      "htmlUrl": "https://github.com/srmanda-cs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72903456?v=4"
-    }
-  },
   "yesilms": {
     "ok": true,
     "fetchedAt": "2026-04-04T02:01:41.128Z",
@@ -1096,16 +1078,6 @@
       "htmlUrl": "https://github.com/jdmar3",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2459227?v=4"
     }
-  },
-  "BenediktMeierUIT": {
-    "ok": false,
-    "status": 404,
-    "fetchedAt": "2026-04-06T00:17:17.976Z"
-  },
-  "super-lou": {
-    "ok": false,
-    "status": 404,
-    "fetchedAt": "2026-04-06T00:17:18.287Z"
   },
   "summitcheung": {
     "ok": true,
@@ -4195,24 +4167,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/34090667?v=4"
     }
   },
-  "Louis-wr": {
-    "ok": true,
-    "fetchedAt": "2026-04-04T13:03:45.647Z",
-    "profile": {
-      "login": "Louis-wr",
-      "name": "",
-      "company": "",
-      "location": "",
-      "bio": "",
-      "blog": "",
-      "twitterUsername": "",
-      "followers": 0,
-      "following": 1,
-      "publicRepos": 0,
-      "htmlUrl": "https://github.com/Louis-wr",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85620187?v=4"
-    }
-  },
   "nightowlaz": {
     "ok": true,
     "fetchedAt": "2026-04-04T13:03:45.759Z",
@@ -4913,24 +4867,6 @@
       "publicRepos": 3,
       "htmlUrl": "https://github.com/Falco-KUB",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32436113?v=4"
-    }
-  },
-  "ofahimIQSS": {
-    "ok": true,
-    "fetchedAt": "2026-04-04T13:03:48.933Z",
-    "profile": {
-      "login": "ofahimIQSS",
-      "name": "Omer Fahim",
-      "company": "",
-      "location": "",
-      "bio": "",
-      "blog": "",
-      "twitterUsername": "",
-      "followers": 2,
-      "following": 0,
-      "publicRepos": 7,
-      "htmlUrl": "https://github.com/ofahimIQSS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/182560764?v=4"
     }
   },
   "stevenferey": {
@@ -6353,6 +6289,114 @@
       "publicRepos": 25,
       "htmlUrl": "https://github.com/subtleazn",
       "avatarUrl": "https://avatars.githubusercontent.com/u/35722806?v=4"
+    }
+  },
+  "aluisiopulga": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:34:35.926Z",
+    "profile": {
+      "login": "aluisiopulga",
+      "name": "Aluisio Ricardo Marques Pulga",
+      "company": "",
+      "location": "Petrópolis, RJ, Brazil",
+      "bio": "Senior Software Architect · Drupal (6–11) · Harvard Dataverse · CoreTrustSeal · PHP · REST APIs · AI integration (MCP) · Open to remote (EU)",
+      "blog": "https://www.linkedin.com/in/aluisiopulga/",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 0,
+      "publicRepos": 6,
+      "htmlUrl": "https://github.com/aluisiopulga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151930434?v=4"
+    }
+  },
+  "ashmanda-cs": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:34:51.184Z",
+    "profile": {
+      "login": "ashmanda-cs",
+      "name": "Ash Manda",
+      "company": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "bio": "I do computers kinda stuff for cash.",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 31,
+      "following": 31,
+      "publicRepos": 7,
+      "htmlUrl": "https://github.com/ashmanda-cs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72903456?v=4"
+    }
+  },
+  "fsformiga": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:35:05.858Z",
+    "profile": {
+      "login": "fsformiga",
+      "name": "Felipe Formiga",
+      "company": "SBC",
+      "location": "Porto Alegre",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 1,
+      "publicRepos": 0,
+      "htmlUrl": "https://github.com/fsformiga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76817139?v=4"
+    }
+  },
+  "liuzhao48252": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:35:12.606Z",
+    "profile": {
+      "login": "liuzhao48252",
+      "name": "",
+      "company": "",
+      "location": "",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 4,
+      "publicRepos": 14,
+      "htmlUrl": "https://github.com/liuzhao48252",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36275967?v=4"
+    }
+  },
+  "marinachagas": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:35:30.952Z",
+    "profile": {
+      "login": "marinachagas",
+      "name": "",
+      "company": "",
+      "location": "",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 1,
+      "publicRepos": 1,
+      "htmlUrl": "https://github.com/marinachagas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53793690?v=4"
+    }
+  },
+  "thiagolepidus": {
+    "ok": true,
+    "fetchedAt": "2026-12-16T12:35:42.345Z",
+    "profile": {
+      "login": "thiagolepidus",
+      "name": "Thiago Matos",
+      "company": "@Lepidus",
+      "location": "Brasil",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 3,
+      "following": 1,
+      "publicRepos": 19,
+      "htmlUrl": "https://github.com/thiagolepidus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79112589?v=4"
     }
   }
 }

@@ -9,6 +9,7 @@ const requestedUsernames = process.argv.slice(2).map((value) => value.trim()).fi
 const rawMembers = await readFile(membersPath, "utf8");
 const usernames = getUsernamesToFetch(rawMembers, requestedUsernames);
 const cache = await readJsonIfExists(cachePath);
+const prunedUsernames = pruneRemovedUsers(cache, getUsernamesFromTsv(rawMembers));
 
 let remaining = Number.POSITIVE_INFINITY;
 let resetAt = "";
@@ -73,6 +74,23 @@ await writeFile(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
 console.log(
   `Updated ${cachePath.pathname} with ${fetchedCount} GitHub user record${fetchedCount === 1 ? "" : "s"}.`,
 );
+
+if (prunedUsernames.length > 0) {
+  console.log(
+    `Pruned ${prunedUsernames.length} user${prunedUsernames.length === 1 ? "" : "s"} no longer in ${membersPath.pathname}: ${prunedUsernames.join(", ")}`,
+  );
+}
+
+function pruneRemovedUsers(cache, knownUsernames) {
+  const known = new Set(knownUsernames);
+  const pruned = Object.keys(cache).filter((username) => !known.has(username));
+
+  for (const username of pruned) {
+    delete cache[username];
+  }
+
+  return pruned;
+}
 
 function getUsernamesFromTsv(tsv) {
   const [headerLine, ...lines] = tsv.trim().split(/\r?\n/);

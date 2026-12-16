@@ -2,15 +2,15 @@ export const SNAPSHOT_META = {
   "source": "https://docs.google.com/spreadsheets/d/1o9DD-MQ0WkrYaEFTD5rF_NtyL8aUISgURsAXSL7Budk/export?gid=0&format=tsv",
   "installationSource": "https://iqss.github.io/dataverse-installations/data/data.json",
   "githubUserSource": "https://api.github.com/users/{username}",
-  "generatedAt": "2026-11-08T18:06:59.832Z",
-  "rowCount": 355,
-  "matchedCountryCount": 203,
-  "matchedContinentCount": 203,
-  "matchedInstallationDescriptionCount": 200,
-  "matchedGdccMemberCount": 108,
-  "matchedCoreTrustSealCount": 52,
-  "matchedDataverseTvCount": 46,
-  "matchedGitHubProfileCount": 351
+  "generatedAt": "2026-12-16T12:38:47.457Z",
+  "rowCount": 358,
+  "matchedCountryCount": 202,
+  "matchedContinentCount": 202,
+  "matchedInstallationDescriptionCount": 199,
+  "matchedGdccMemberCount": 106,
+  "matchedCoreTrustSealCount": 50,
+  "matchedDataverseTvCount": 47,
+  "matchedGitHubProfileCount": 355
 };
 
 export const MEMBERS_SNAPSHOT = [
@@ -565,6 +565,33 @@ export const MEMBERS_SNAPSHOT = [
     }
   },
   {
+    "GitHub Username": "aluisiopulga",
+    "Primary installation": "arcadados.fiocruz.br",
+    "Zulip ID": "",
+    "Working Groups": "",
+    "Issue": "",
+    "Country": "",
+    "Continent": "",
+    "Installation Description": "",
+    "GDCC Member": false,
+    "CoreTrustSeals": [],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "aluisiopulga",
+      "name": "Aluisio Ricardo Marques Pulga",
+      "company": "",
+      "location": "Petrópolis, RJ, Brazil",
+      "bio": "Senior Software Architect · Drupal (6–11) · Harvard Dataverse · CoreTrustSeal · PHP · REST APIs · AI integration (MCP) · Open to remote (EU)",
+      "blog": "https://www.linkedin.com/in/aluisiopulga/",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 0,
+      "publicRepos": 6,
+      "htmlUrl": "https://github.com/aluisiopulga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151930434?v=4"
+    }
+  },
+  {
     "GitHub Username": "alungarska",
     "Primary installation": "",
     "Zulip ID": "",
@@ -882,6 +909,35 @@ export const MEMBERS_SNAPSHOT = [
     }
   },
   {
+    "GitHub Username": "ashmanda-cs",
+    "Primary installation": "dataverse.unc.edu",
+    "Zulip ID": "1034135",
+    "Working Groups": "",
+    "Issue": "",
+    "Country": "USA",
+    "Continent": "North America",
+    "Installation Description": "Open for all researchers worldwide from all disciplines to deposit data. The Odum Institute also offers multiple data curation service levels.",
+    "GDCC Member": true,
+    "CoreTrustSeals": [
+      "https://www.coretrustseal.org/wp-content/uploads/2020/10/Odum-Institute-Data-Archive.pdf"
+    ],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "ashmanda-cs",
+      "name": "Ash Manda",
+      "company": "University of North Carolina at Chapel Hill",
+      "location": "Chapel Hill, NC",
+      "bio": "I do computers kinda stuff for cash.",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 31,
+      "following": 31,
+      "publicRepos": 7,
+      "htmlUrl": "https://github.com/ashmanda-cs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72903456?v=4"
+    }
+  },
+  {
     "GitHub Username": "Athemis",
     "Primary installation": "",
     "Zulip ID": "867821",
@@ -1098,22 +1154,6 @@ export const MEMBERS_SNAPSHOT = [
       "htmlUrl": "https://github.com/beepsoft",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1926265?v=4"
     }
-  },
-  {
-    "GitHub Username": "BenediktMeierUIT",
-    "Primary installation": "dataverse.no",
-    "Zulip ID": "699150",
-    "Working Groups": "",
-    "Issue": "",
-    "Country": "Norway",
-    "Continent": "Europe",
-    "Installation Description": "DataverseNO is a national, generalist repository for open research data from researchers from Norwegian research institutions. DataverseNO enables the FAIR Guiding Principles for scientific data management and stewardship and is CoreTrustSeal certified.",
-    "GDCC Member": true,
-    "CoreTrustSeals": [
-      "https://www.coretrustseal.org/wp-content/uploads/2020/03/DataverseNO.pdf"
-    ],
-    "DataverseTV": false,
-    "GitHub Profile": null
   },
   {
     "GitHub Username": "bgunia",
@@ -3142,6 +3182,33 @@ export const MEMBERS_SNAPSHOT = [
     }
   },
   {
+    "GitHub Username": "fsformiga",
+    "Primary installation": "",
+    "Zulip ID": "",
+    "Working Groups": "",
+    "Issue": "https://github.com/IQSS/dataverse/issues/12956",
+    "Country": "",
+    "Continent": "",
+    "Installation Description": "",
+    "GDCC Member": false,
+    "CoreTrustSeals": [],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "fsformiga",
+      "name": "Felipe Formiga",
+      "company": "SBC",
+      "location": "Porto Alegre",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 1,
+      "publicRepos": 0,
+      "htmlUrl": "https://github.com/fsformiga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76817139?v=4"
+    }
+  },
+  {
     "GitHub Username": "fsmutniak",
     "Primary installation": "dataverse.tdl.org",
     "Zulip ID": "899920",
@@ -4979,7 +5046,7 @@ export const MEMBERS_SNAPSHOT = [
     "Installation Description": "Share, archive, and get credit for your data. Find and cite data across all research fields.",
     "GDCC Member": true,
     "CoreTrustSeals": [],
-    "DataverseTV": false,
+    "DataverseTV": true,
     "GitHub Profile": {
       "login": "KatalinaToth",
       "name": "",
@@ -5560,6 +5627,33 @@ export const MEMBERS_SNAPSHOT = [
     }
   },
   {
+    "GitHub Username": "liuzhao48252",
+    "Primary installation": "",
+    "Zulip ID": "",
+    "Working Groups": "",
+    "Issue": "https://github.com/IQSS/dataverse/issues/12316",
+    "Country": "",
+    "Continent": "",
+    "Installation Description": "",
+    "GDCC Member": false,
+    "CoreTrustSeals": [],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "liuzhao48252",
+      "name": "",
+      "company": "",
+      "location": "",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 4,
+      "publicRepos": 14,
+      "htmlUrl": "https://github.com/liuzhao48252",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36275967?v=4"
+    }
+  },
+  {
     "GitHub Username": "lmaylein",
     "Primary installation": "heidata.uni-heidelberg.de",
     "Zulip ID": "651855",
@@ -5611,35 +5705,6 @@ export const MEMBERS_SNAPSHOT = [
       "publicRepos": 1,
       "htmlUrl": "https://github.com/lobbikerivm",
       "avatarUrl": "https://avatars.githubusercontent.com/u/135022299?v=4"
-    }
-  },
-  {
-    "GitHub Username": "Louis-wr",
-    "Primary installation": "dataverse.no",
-    "Zulip ID": "",
-    "Working Groups": "",
-    "Issue": "",
-    "Country": "Norway",
-    "Continent": "Europe",
-    "Installation Description": "DataverseNO is a national, generalist repository for open research data from researchers from Norwegian research institutions. DataverseNO enables the FAIR Guiding Principles for scientific data management and stewardship and is CoreTrustSeal certified.",
-    "GDCC Member": true,
-    "CoreTrustSeals": [
-      "https://www.coretrustseal.org/wp-content/uploads/2020/03/DataverseNO.pdf"
-    ],
-    "DataverseTV": false,
-    "GitHub Profile": {
-      "login": "Louis-wr",
-      "name": "",
-      "company": "",
-      "location": "",
-      "bio": "",
-      "blog": "",
-      "twitterUsername": "",
-      "followers": 0,
-      "following": 1,
-      "publicRepos": 0,
-      "htmlUrl": "https://github.com/Louis-wr",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85620187?v=4"
     }
   },
   {
@@ -5831,6 +5896,33 @@ export const MEMBERS_SNAPSHOT = [
       "publicRepos": 28,
       "htmlUrl": "https://github.com/marangiop",
       "avatarUrl": "https://avatars.githubusercontent.com/u/29339953?v=4"
+    }
+  },
+  {
+    "GitHub Username": "marinachagas",
+    "Primary installation": "data.scielo.org",
+    "Zulip ID": "",
+    "Working Groups": "",
+    "Issue": "",
+    "Country": "Brazil",
+    "Continent": "South America",
+    "Installation Description": "SciELO Data is a multidisciplinary repository for deposition, preservation and dissemination of research data from articles submitted and approved for publication, already published in SciELO Network journals or deposited in SciELO Preprints.",
+    "GDCC Member": false,
+    "CoreTrustSeals": [],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "marinachagas",
+      "name": "",
+      "company": "",
+      "location": "",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 0,
+      "following": 1,
+      "publicRepos": 1,
+      "htmlUrl": "https://github.com/marinachagas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53793690?v=4"
     }
   },
   {
@@ -8122,35 +8214,6 @@ export const MEMBERS_SNAPSHOT = [
     }
   },
   {
-    "GitHub Username": "srmanda-cs",
-    "Primary installation": "dataverse.unc.edu",
-    "Zulip ID": "1034135",
-    "Working Groups": "",
-    "Issue": "",
-    "Country": "USA",
-    "Continent": "North America",
-    "Installation Description": "Open for all researchers worldwide from all disciplines to deposit data. The Odum Institute also offers multiple data curation service levels.",
-    "GDCC Member": true,
-    "CoreTrustSeals": [
-      "https://www.coretrustseal.org/wp-content/uploads/2020/10/Odum-Institute-Data-Archive.pdf"
-    ],
-    "DataverseTV": false,
-    "GitHub Profile": {
-      "login": "srmanda-cs",
-      "name": "Ash Manda",
-      "company": "University of North Carolina at Chapel Hill",
-      "location": "Chapel Hill, NC",
-      "bio": "I do computers kinda stuff for cash.",
-      "blog": "",
-      "twitterUsername": "",
-      "followers": 31,
-      "following": 31,
-      "publicRepos": 10,
-      "htmlUrl": "https://github.com/srmanda-cs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72903456?v=4"
-    }
-  },
-  {
     "GitHub Username": "stefanandonov",
     "Primary installation": "",
     "Zulip ID": "",
@@ -8501,6 +8564,33 @@ export const MEMBERS_SNAPSHOT = [
       "publicRepos": 218,
       "htmlUrl": "https://github.com/thewilkybarkid",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1784740?v=4"
+    }
+  },
+  {
+    "GitHub Username": "thiagolepidus",
+    "Primary installation": "",
+    "Zulip ID": "",
+    "Working Groups": "",
+    "Issue": "",
+    "Country": "",
+    "Continent": "",
+    "Installation Description": "",
+    "GDCC Member": false,
+    "CoreTrustSeals": [],
+    "DataverseTV": false,
+    "GitHub Profile": {
+      "login": "thiagolepidus",
+      "name": "Thiago Matos",
+      "company": "@Lepidus",
+      "location": "Brasil",
+      "bio": "",
+      "blog": "",
+      "twitterUsername": "",
+      "followers": 3,
+      "following": 1,
+      "publicRepos": 19,
+      "htmlUrl": "https://github.com/thiagolepidus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79112589?v=4"
     }
   },
   {
